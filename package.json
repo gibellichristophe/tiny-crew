@@ -2,13 +2,16 @@
   "name": "tiny-crew",
   "version": "0.0.0",
   "description": "",
-  "scripts": {},
+  "scripts": {
+    "dev": "pnpm --filter @tiny-crew/desktop tauri dev",
+    "test": "pnpm -r test"
+  },
   "keywords": [],
   "author": "",
   "license": "UNLICENSED",
   "packageManager": "pnpm@10.34.9",
   "private": true,
   "devDependencies": {
-    "typescript": "^7.1.2"
+    "typescript": "catalog:"
   }
 }

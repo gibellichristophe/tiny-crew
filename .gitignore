@@ -1,19 +1,22 @@
-# Essais jetables (contiennent des chemins et identifiants perso)
+# Throwaway experiments (hold local paths and session ids)
 spikes/
 
-# Dépendances installées par pnpm
+# Dependencies installed by pnpm
 node_modules/
 
 # Builds
 dist/
 target/
 
-# Fichiers d'environnement (secrets)
+# TypeScript incremental build info
+*.tsbuildinfo
+
+# Environment files (secrets)
 .env
 .env.*
 
 # Logs
 *.log
 
-# Fichiers système macOS
+# macOS system files
 .DS_Store
