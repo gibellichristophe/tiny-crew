@@ -2,7 +2,9 @@
   "name": "tiny-crew",
   "version": "0.0.0",
   "description": "",
-  "scripts": {},
+  "scripts": {
+    "dev": "pnpm --filter @tiny-crew/desktop tauri dev"
+  },
   "keywords": [],
   "author": "",
   "license": "UNLICENSED",
