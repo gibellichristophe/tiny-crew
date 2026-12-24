@@ -1,0 +1,19 @@
+# Essais jetables (contiennent des chemins et identifiants perso)
+spikes/
+
+# Dépendances installées par pnpm
+node_modules/
+
+# Builds
+dist/
+target/
+
+# Fichiers d'environnement (secrets)
+.env
+.env.*
+
+# Logs
+*.log
+
+# Fichiers système macOS
+.DS_Store
