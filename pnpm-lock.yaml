@@ -29,6 +29,9 @@ importers:
       '@tauri-apps/plugin-opener':
         specifier: ^2
         version: 2.7.3
+      '@tiny-crew/protocol':
+        specifier: workspace:*
+        version: link:../../packages/protocol
       pixi.js:
         specifier: ^8.24.0
         version: 8.24.0
@@ -63,6 +66,12 @@ importers:
       vitest:
         specifier: ^5.1.2
         version: 5.1.2(vite@8.4.6)
+
+  packages/protocol:
+    devDependencies:
+      typescript:
+        specifier: 'catalog:'
+        version: 7.1.2
 
 packages:
 
