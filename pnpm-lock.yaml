@@ -29,6 +29,9 @@ importers:
       '@tauri-apps/plugin-opener':
         specifier: ^2
         version: 2.7.3
+      '@tiny-crew/protocol':
+        specifier: workspace:*
+        version: link:../../packages/protocol
       pixi.js:
         specifier: ^8.24.0
         version: 8.24.0
