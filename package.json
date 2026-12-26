@@ -4,6 +4,7 @@
   "description": "",
   "scripts": {
     "dev": "pnpm --filter @tiny-crew/desktop tauri dev",
+    "typecheck": "pnpm -r typecheck",
     "test": "pnpm -r test"
   },
   "keywords": [],
